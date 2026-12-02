@@ -1,24 +1,24 @@
 # CiteReady GitHub Action (`zColdWater/citeready-action@v1`)
 
-[![CiteReady AI Search Score](https://citeready-checker.appwrite.network/api/badge?url=citeready-checker.appwrite.network)](https://citeready-checker.appwrite.network/?url=citeready-checker.appwrite.network)
+[![CiteReady AI Search Score](https://cite.shipbastion.com/api/badge?url=cite.shipbastion.com)](https://cite.shipbastion.com/?url=cite.shipbastion.com)
 
-[![AI CiteReady](https://img.shields.io/badge/CiteReady-AI%20Search%20%26%20llms.txt-7c3aed)](https://citeready-checker.appwrite.network/?ref=gh-citeready-action-badge)
+[![AI CiteReady](https://img.shields.io/badge/CiteReady-AI%20Search%20%26%20llms.txt-7c3aed)](https://cite.shipbastion.com/?ref=gh-citeready-action-badge)
 [![GitHub Release](https://img.shields.io/badge/release-v1.0.0-7c3aed)](https://github.com/zColdWater/citeready-action/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 
 **Zero-dependency GitHub Action to verify `/llms.txt`, `/robots.txt` rules across 10 AI search crawlers (`OAI-SearchBot`, `PerplexityBot`, `ClaudeBot`, `GPTBot`, `Google-Extended`), and Schema.org JSON-LD entity graphs on every deploy.**
 
-- **Free Online Side-by-Side Competitor AI Search PK:** [https://citeready-checker.appwrite.network/?a=linear.app&b=stripe.com](https://citeready-checker.appwrite.network/?a=linear.app&b=stripe.com&ref=gh-citeready-action)
-- **Free `/llms.txt` Generator:** [https://citeready-checker.appwrite.network/generator](https://citeready-checker.appwrite.network/generator?ref=gh-citeready-action)
-- **CiteReady Fix Kit Unlock ($2 Launch Special, ~~$12~~):** [https://omnipulse-x402.appwrite.network/go/gumroad/citeready](https://omnipulse-x402.appwrite.network/go/gumroad/citeready)
-- **OmniForge 3-in-1 Complete Suite ($5 Launch Special, ~~$29~~):** [https://omnipulse-x402.appwrite.network/go/gumroad/launch-stack](https://omnipulse-x402.appwrite.network/go/gumroad/launch-stack)
+- **Free Online Side-by-Side Competitor AI Search PK:** [https://cite.shipbastion.com/?a=linear.app&b=stripe.com](https://cite.shipbastion.com/?a=linear.app&b=stripe.com&ref=gh-citeready-action)
+- **Free `/llms.txt` Generator:** [https://cite.shipbastion.com/generator](https://cite.shipbastion.com/generator?ref=gh-citeready-action)
+- **CiteReady Fix Kit Unlock ($2 Launch Special, ~~$12~~):** [https://cite.shipbastion.com/#pricing](https://cite.shipbastion.com/#pricing)
+- **OmniForge 3-in-1 Complete Suite ($5 Launch Special, ~~$29~~):** [https://shipbastion.com/#pricing](https://shipbastion.com/#pricing)
 
 ---
 
 ## Zero-Install Terminal One-Liner
 
 ```bash
-curl -fsSL https://citeready-checker.appwrite.network/cli.sh | sh -s -- cursor.com
+curl -fsSL https://cite.shipbastion.com/cli.sh | sh -s -- cursor.com
 ```
 
 ## Quick Start (`uses: zColdWater/citeready-action@v1`)

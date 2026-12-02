@@ -13,7 +13,7 @@ async function safeGet(url) {
     const res = await fetch(url, {
       redirect: "follow",
       signal: ctrl.signal,
-      headers: { "User-Agent": "CiteReady-GitHub-Action/1.0 (+https://citeready-checker.appwrite.network)" }
+      headers: { "User-Agent": "CiteReady-GitHub-Action/1.0 (+https://cite.shipbastion.com)" }
     });
     const text = await res.text();
     clearTimeout(t);
@@ -100,7 +100,7 @@ async function main() {
   if (/rel=["']canonical["']/i.test(page.text)) score += 6;
 
   score = Math.max(0, Math.min(100, score));
-  const pkUrl = `https://citeready-checker.appwrite.network/?a=${encodeURIComponent(u.hostname)}&b=stripe.com&ref=gh-citeready-action`;
+  const pkUrl = `https://cite.shipbastion.com/?a=${encodeURIComponent(u.hostname)}&b=stripe.com&ref=gh-citeready-action`;
 
   console.log(`CiteReady GEO Score for ${u.href}: ${score}/100 | /llms.txt: ${hasLlms} | JSON-LD blocks: ${jsonLdBlocks.length} | Blocked AI bots: ${blocked.length}/10`);
   for (const g of gaps) console.log(`  - ${g}`);
